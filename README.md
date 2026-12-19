@@ -9,7 +9,7 @@ Homebrew Game Boy Advance ROMs made by **Hemanta Bhattarai**.
 
 ## Play
 
-Download a `.gba` file and open it in a Game Boy Advance emulator such as [mGBA](https://mgba.io), VBA-M, or RetroArch with the mGBA core. Both ROMs are homebrew and also intended for compatible GBA flashcarts.
+Download a `.gba` file and open it in a Game Boy Advance emulator such as [mGBA](https://mgba.io), VBA-M, or RetroArch with the mGBA core. Both ROMs are homebrew and also intended for compatible GBA flashcarts. The latest builds reduce rendering work per frame for smoother play on GBA hardware and mobile emulators.
 
 ### Birendra Treasure Hunt
 
