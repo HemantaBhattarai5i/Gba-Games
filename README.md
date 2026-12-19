@@ -4,7 +4,7 @@ Homebrew Game Boy Advance ROMs made by **Hemanta Bhattarai**.
 
 | Game | Download ROM | Description |
 | --- | --- | --- |
-| **Birendra Treasure Hunt: Demons of the Campus** | [birendra.gba](birendra-treasure-hunt/birendra.gba) | Explore six campus-inspired zones, collect relics, fight demons, and defeat the Demon King. |
+| **Birendra Treasure Hunt: Demons of the Campus** | [birendra.gba](birendra-treasure-hunt/birendra.gba) | Explore six campus-inspired zones, collect relics, dodge imp fireballs, and defeat the Demon King. |
 | **Flappy Bird — Enhanced Edition** | [flappy.gba](flappy-bird/flappy.gba) | Flap through pipes, collect coins, and use coins to revive. |
 
 ## Play

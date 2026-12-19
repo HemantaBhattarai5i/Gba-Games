@@ -15,7 +15,7 @@ A top-down homebrew GBA adventure set around Birendra Multiple Campus in Bharatp
 
 ## Main Gate combat
 
-Imps maintain space instead of walking on top of the player. Point-blank shots are checked along their path and can hit overlapping enemies reliably. Move to aim, then hold **A** to fire.
+Imps pursue the player, spit timed fireballs, and dodge only at close contact range. They remain easy to reach and shoot without covering the hero sprite. Point-blank shots are checked along their path and can hit reliably. Move to aim, then hold **A** to fire.
 
 ## About
 
