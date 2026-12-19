@@ -1,8 +1,15 @@
 # Birendra Treasure Hunt: Demons of the Campus
 
-**Download:** [`birendra.gba`](birendra.gba)
+**ROM:** [`birendra.gba`](birendra.gba)
+**Source:** [`main.c`](main.c)
 
-A top-down homebrew GBA adventure set around Birendra Multiple Campus in Bharatpur, Chitwan, Nepal. Explore six zones, talk to campus staff for clues, collect three relics per zone, and fight the demons. The final zone ends with a Demon King boss battle.
+A top-down homebrew GBA adventure inspired by Birendra Multiple Campus in Bharatpur, Chitwan, Nepal. Explore six zones, talk to staff for clues, collect relics, and defeat the Demon King.
+
+## Screenshots
+
+| Title | Main Gate | Demon King |
+| --- | --- | --- |
+| ![Title](screenshots/01_title.png) | ![Main Gate](screenshots/05_zone1_main_gate.png) | ![Boss zone](screenshots/13_zone6_boss.png) |
 
 ## Controls
 
@@ -13,14 +20,10 @@ A top-down homebrew GBA adventure set around Birendra Multiple Campus in Bharatp
 | B | Talk to nearby staff; back/close dialogue |
 | Start | Pause or resume |
 
-## Main Gate combat
+The six areas are Main Gate, Chitwan High School, Academic Block, Central Library, Science Lab, and Birendra Bhawan. Find three relics in each zone; the final exit also requires defeating the Demon King.
 
-Imps pursue the player, spit timed fireballs, and dodge only at close contact range. They remain easy to reach and shoot without covering the hero sprite. Point-blank shots are checked along their path and can hit reliably. Move to aim, then hold **A** to fire.
+Imps pursue the hero, spit timed fireballs, and dodge only at close contact range. Point-blank shots are detected reliably, and the renderer is optimized to reduce frame work on mobile emulators.
 
-The GBA build also uses packed-pixel drawing and avoids unnecessary full-screen clears to reduce frame-rendering work on mobile emulators.
-
-## About
-
-The game is a fan-made interpretation inspired by publicly available campus information. Its playable layouts are not official campus maps. This game is not affiliated with Birendra Multiple Campus or Nintendo.
+The campus setting and level layouts are fan-made interpretations, not official campus maps. This game is not affiliated with Birendra Multiple Campus or Nintendo.
 
 Made by **Hemanta Bhattarai** · [github.com/HemantaBhattarai5i](https://github.com/HemantaBhattarai5i)

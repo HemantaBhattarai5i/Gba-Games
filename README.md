@@ -1,6 +1,6 @@
 # Hemanta's Game Boy Advance Games
 
-Homebrew Game Boy Advance ROMs made by **Hemanta Bhattarai**.
+Homebrew Game Boy Advance ROMs made by **Hemanta Bhattarai**. Each game folder contains its ROM, C source, screenshots, and game information README; test and build-support files are not included.
 
 | Game | Download ROM | Description |
 | --- | --- | --- |
